@@ -1,1 +1,11 @@
 ## Tópicos
+- (1)Container: Para criar caixas comuns e personalizadas.
+- (2)Text: Para exibir texto na interface do usuário.
+- (3)Image: Para exibir imagens.
+- (4)ListView: Para criar listas roláveis.
+- (5)AppBar: Para criar a barra superior do aplicativo.
+- (6)Button: Para adicionar botões interativos.
+- (7)TextField: Para entrada de texto.
+- (8)Row e Column: Para organizar elementos em linhas e colunas.
+- (9)Card: Para criar cartões comuns em aplicativos.
+- (10)Icon: Para adicionar ícones facilmente.
