@@ -1,5 +1,6 @@
 <p>Essa página tem como objetivo mostrar a navegação do aplicativo</p>
-
+<h2> Mapa de Navegação</h2>
+<img src=>
 <h2>Diagrama de Navegação</h2>
 <img src=>
 
