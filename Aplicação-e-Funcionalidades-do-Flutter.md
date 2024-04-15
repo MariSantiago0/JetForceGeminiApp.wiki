@@ -9,3 +9,4 @@
 - (8)Row e Column: Para organizar elementos em linhas e colunas.
 - (9)Card: Para criar cartões comuns em aplicativos.
 - (10)Icon: Para adicionar ícones facilmente.
+- (11)BottomNavigationBar: é uma barra localizada no canto inferior da página que exibe as telas disponíveis para navegação
