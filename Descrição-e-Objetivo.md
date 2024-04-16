@@ -13,4 +13,3 @@ OBS: Cada tela tem um botão para voltar para o menu.
 ## Objetivo
 A meta desse trabalho é desenvolver um aplicativo que forneça informações sobre o jogo, utilizando do software Flutter para uma melhor execução do projeto.
 
-## Funcionalidade
