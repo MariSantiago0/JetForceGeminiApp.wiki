@@ -1,10 +1,10 @@
 <p>Essa página tem como objetivo mostrar a navegação do aplicativo.</p>
 
-<h2> Mapa de Navegação</h2>
+## Mapa de Navegação
 ![mapa](https://github.com/MariSantiago0/JetForceGeminiApp/blob/main/imgs/mapadenavegacaoo.png?raw=true)
 
-<h2>Diagrama de Navegação</h2>
-<img src=>
+## Diagrama de Navegação
+![diagrama](https://github.com/MariSantiago0/JetForceGeminiApp/blob/main/imgs/diagrama.png?raw=true)
 
 <h2>Telas e Aplicações do Flutter</h2>
 
