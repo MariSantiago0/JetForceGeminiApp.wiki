@@ -19,27 +19,25 @@
  - (9)BottomNavigationBar
 
 ### Tela de carregamento 
-<img src="imgs/teladecarregamento.png">
-<a href=""
->
+![carregamento](https://github.com/MariSantiago0/JetForceGeminiApp/blob/main/imgs/teladecarregamento.png?raw=true)
+
 ###  Menu
-<img src="imgs/telademenu.png"> 
+![menu](https://github.com/MariSantiago0/JetForceGeminiApp/blob/main/imgs/telademenu.png?raw=true)
 
 ###  Página da História
-<img src="imgs/historiapgn.png">
+![historia](https://github.com/MariSantiago0/JetForceGeminiApp/blob/main/imgs/historiapgn.png?raw=true)
 
 ###  Página dos Personagens
-<img src="imgs/personagenspgn.png">
+![personagens](https://github.com/MariSantiago0/JetForceGeminiApp/blob/main/imgs/persoangenspgn.png?raw=true)
 
 ###  Página dos Planetas
-<img src="imgs/planetaspgn.png">
+![planetas](https://github.com/MariSantiago0/JetForceGeminiApp/blob/main/imgs/planetaspgn.png?raw=true)
 
 ###  Página dos Cenários
-<img src="imgs/cenariospgn.png">
+![cenarios](https://github.com/MariSantiago0/JetForceGeminiApp/blob/main/imgs/cenariospgn.png?raw=true)
 
 ###  Página da Gameplay
-<img src="imgs/gameplaypgn.png">
+![gameplay](https://github.com/MariSantiago0/JetForceGeminiApp/blob/main/imgs/gameplaypgn.png?raw=true)
 
 ###  Página da Trilha Sonora
-<img src="imgs/trilhasonorapgn.png">
-
+![trilhasonora](https://github.com/MariSantiago0/JetForceGeminiApp/blob/main/imgs/trilhasonorapgn.png?raw=true)
