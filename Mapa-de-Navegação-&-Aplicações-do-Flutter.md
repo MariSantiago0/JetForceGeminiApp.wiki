@@ -8,11 +8,20 @@
 
 <h2>Telas e Aplicações do Flutter</h2>
 
-- (1)
+ - (1)Container
+ - (2)Text
+ - (3)Image
+ - (4)ListView
+ - (5)AppBar
+ - (6)Button
+ - (7)Row e Column
+ - (8)Icon
+ - (9)BottomNavigationBar
 
 ### Tela de carregamento 
 <img src="imgs/teladecarregamento.png">
-
+<a href=""
+>
 ###  Menu
 <img src="imgs/telademenu.png"> 
 
