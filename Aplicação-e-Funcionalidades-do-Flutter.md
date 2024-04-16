@@ -11,7 +11,8 @@
 
 
 ## Funcionalidades do Flutter
-1. **Container**: É um widget conveniente que combina widgets comuns de pintura, posicionamento e dimensionamento. Os principais parâmetros são:
+### 1. **Container**
+É um widget conveniente que combina widgets comuns de pintura, posicionamento e dimensionamento. Os principais parâmetros são:
  - `child`: Está dentro do container e pode conter qualquer widget do Flutter, como um **Text**, **Image**, **Column**, **Row**, etc.
  - `alignment`: Serve para alinhar o child dentro do Container. Ele recebe um valor do tipo Alignment. Um exemplo é o **Alignment.center** que centraliza o child dentro do Container.
  - `padding`:  É usado para dar um espaço interno ao Container. Ele recebe um valor do tipo **EdgeInsets**. Por exemplo, **EdgeInsets.all(8.0)** irá adicionar um padding de 8 pixels em todas as direções (topo, direita, fundo, esquerda).
@@ -21,7 +22,8 @@
 
 <br>
 
-2. **Text**: Exibe uma string de texto com um único estilo. Os principais parâmetros são:
+### 2. **Text**
+Exibe uma string de texto com um único estilo. Os principais parâmetros são:
  - `data`: O texto que será exibido. Ele recebe um valor do tipo **String**.
  - `style`: Estiliza o texto. Ele recebe um valor do tipo **TextStyle**, que pode incluir configurações como **cor do texto**, **tamanho da fonte**, **peso da fonte**, **estilo da fonte**, etc.
  - `textAlign`: Alinha o texto. Ele recebe um valor do tipo **TextAlign**. Por exemplo, **TextAlign.center** irá centralizar o texto.
@@ -32,7 +34,10 @@
  - `textScaleFactor`: Escalar o texto. Ele recebe um valor do tipo **double**. Por exemplo, **textScaleFactor: 1.5** irá fazer o texto ser 50% maior do que o tamanho normal.
  - `maxLines`: Definir o número máximo de linhas que o texto pode ocupar. Ele recebe um valor do tipo **int**. Por exemplo, **maxLines: 3** irá fazer o texto ocupar no máximo 3 linhas.
 
-3. **Image**: Exibe uma imagem. Os principais parâmetros são:
+<br>
+
+### 3. **Image**
+Exibe uma imagem. Os principais parâmetros são:
  - `image`: Exibe a imagem. Ele recebe um valor do tipo **ImageProvider**, que pode ser um **AssetImage, NetworkImage, FileImage, etc.**
  - `frameBuilder`: Este parâmetro é uma função que permite personalizar a construção do quadro da imagem. Ele recebe um valor do tipo **ImageFrameBuilder.**
  - `errorBuilder`: Permite definir um widget a ser exibido no caso de erro ao carregar a imagem. Ele recebe um valor do tipo **ImageErrorWidgetBuilder**.
@@ -43,7 +48,10 @@
  - `gaplessPlayback`: Controla se a imagem deve piscar entre quadros. Ele recebe um valor do tipo **bool**.
  - `isAntiAlias`: Controla se a imagem deve ser suavizada. Ele recebe um valor do tipo **bool**.
 
-4. **ListView**: Uma lista rolável de widgets organizados linearmente. Os principais parâmetros são:
+<br>
+
+### 4. **ListView**
+Uma lista rolável de widgets organizados linearmente. Os principais parâmetros são:
  - `scrollDirection`: Define a direção de rolagem. Ele recebe um valor do tipo **Axis**. Por exemplo, **Axis.vertical** fará a lista rolar verticalmente.
  - `reverse: Define se a lista deve ser exibida em ordem reversa. Ele recebe um valor do tipo **bool**. Por exemplo, **reverse: true** fará a lista começar do final.
  - `controller`: Controla a posição de rolagem da lista. Ele recebe um valor do tipo **ScrollController**.
@@ -59,7 +67,10 @@
  - `semanticChildCount`: Anuncia quantos filhos semânticos podem ser alcançados. Ele recebe um valor do tipo **int**.
  - `dragStartBehavior`: Determinar o comportamento do início do arrasto. Ele recebe um valor do tipo **DragStartBehavior**.
 
-5. **AppBar**: Uma barra de aplicativos (conhecida como app bar) consiste em uma barra de ferramentas e potencialmente outros widgets, como TabBar e FlexibleSpaceBar. Os principais parâmetros são:
+<br>
+
+### 5. **AppBar**
+Uma barra de aplicativos (conhecida como app bar) consiste em uma barra de ferramentas e potencialmente outros widgets, como TabBar e FlexibleSpaceBar. Os principais parâmetros são:
  - `leading`: Este é o widget que é exibido antes do título. Geralmente é um ícone de menu ou de voltar.
  - `automaticallyImplyLeading`: Este é um booleano que define se o AppBar deve inferir automaticamente o widget Leading. Se for verdadeiro e o leading for nulo, o AppBar deduz um widget adequado com base na rota atual.
  - `title`: Este é o widget principal do AppBar. Geralmente é um texto que descreve a funcionalidade da página atual.
@@ -81,7 +92,10 @@
  - `bottomOpacity`: Este é um double que define a opacidade da parte inferior do AppBar.
  - `toolbarHeight`: Este é um double que define a altura da barra de ferramentas.
 
-6. **Button**: Um botão é um widget que o usuário pode tocar para interagir. Flutter tem vários tipos de botões como ***`ElevatedButton`, `TextButton`, `OutlinedButton`, etc.*** Os principais parâmetros são:
+<br>
+
+### 6. **Button**
+Um botão é um widget que o usuário pode tocar para interagir. Flutter tem vários tipos de botões como ***`ElevatedButton`, `TextButton`, `OutlinedButton`, etc.*** Os principais parâmetros são:
  - `onPressed`: Esta é a função que será chamada quando o botão for pressionado. Se essa função for nula, o botão será desativado.
  - `onLongPress`: Esta é a função que será chamada quando o botão for pressionado por um longo período. Se essa função for nula, o botão não responderá ao pressionamento longo.
  - `style`: Este é um objeto ButtonStyle que define a aparência do botão. Você pode definir várias propriedades como cor de fundo, elevação, forma, etc.
@@ -90,8 +104,10 @@
  - `clipBehavior`: Este é um enum Clip que define como o botão deve ser recortado. Pode ser ***Clip.none, Clip.hardEdge, Clip.antiAlias, ou Clip.antiAliasWithSaveLayer.***
  - `child`: Este é o widget que é exibido dentro do botão. Geralmente é um widget Text ou Icon.
 
+<br>
 
-7. **Row** e **Column**: São widgets flexíveis para organizar outros widgets verticalmente e horizontalmente. Os principais parâmetros são:
+### 7. **Row** e **Column**
+São widgets flexíveis para organizar outros widgets verticalmente e horizontalmente. Os principais parâmetros são:
  - `mainAxisAlignment`: Define o alinhamento dos filhos ao longo do eixo principal. Para um Row, o eixo principal é horizontal e para um Column, é vertical.
  - `mainAxisSize`: Este é um enum que define o tamanho do espaço ao longo do eixo principal ocupado pelo widget. Pode ser MainAxisSize.min (ocupar o mínimo de espaço possível) ou MainAxisSize.max (ocupar o máximo de espaço possível).
  - `crossAxisAlignment`: Este é um enum que define o alinhamento dos filhos ao longo do eixo transversal. Para um Row, o eixo transversal é vertical e para um Column, é horizontal.
@@ -100,11 +116,17 @@
  - `textBaseline`:  Este é um enum que define a linha de base usada para alinhar o texto.
  - `children`: Esta é uma lista de widgets que são os filhos do widget Row ou Column.
 
-8. **Icon**: Um ícone gráfico. Os principais parâmetros são:
+<br>
+
+### 8. **Icon**
+Um ícone gráfico. Os principais parâmetros são:
  - `semanticLabel`: Este é um texto que descreve o ícone. É usado para acessibilidade (leitura em voz alta para usuários com deficiência visual).
  - `textDirection`: Este é um enum que define a direção do ícone. Pode ser TextDirection.rtl (direita para esquerda) ou TextDirection.ltr (esquerda para direita). Isso é especialmente importante para ícones que têm uma direção, como setas ou ícones de texto.
 
-9. **BottomNavigationBar**: É uma barra localizada no canto inferior da página que exibe as telas disponíveis para navegação. Os principais parâmetros são:
+<br>
+
+### 9. **BottomNavigationBar**
+É uma barra localizada no canto inferior da página que exibe as telas disponíveis para navegação. Os principais parâmetros são:
  - `items`: É uma lista de itens de navegação inferior. Cada item é um BottomNavigationBarItem que tem um ícone e título.
  - `onTap`:  É uma função de retorno de chamada que é acionada quando um item é tocado. O índice do item tocado é passado para essa função.
  - `currentIndex`: É o índice do item atualmente selecionado na barra de navegação inferior.
