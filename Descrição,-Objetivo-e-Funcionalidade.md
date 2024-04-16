@@ -10,4 +10,5 @@ O aplicativo é bem simples de se mexer. Logo após a tela de carregamento, o us
 - No segundo botão descreve os personagens que aparecem ao longo da história;
 - No terceiro botão situa os planetas e cenários onde a trajetória é passada;
 - No quarto botão explica como funciona a gameplay do jogo, como as armas para a defesa e habilidades únicas dos personagens;
-- No quinto botão é exposto qual é a trilha sonora que é usado no jogo para uma boa imersão.
+- No quinto e último botão é exposto qual é a trilha sonora que é usado no jogo para uma boa imersão.
+OBS: Cada tela tem um botão para voltar para o menu.
