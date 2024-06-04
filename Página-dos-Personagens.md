@@ -11,7 +11,7 @@ Imagem de Fundo: Possui uma imagem de fundo carregada da pasta img que foi adici
 
 Conteúdo: Uma lista de personagens com imagens e descrições personalizadas.
 
-JUNO
+#### JUNO
 
 Título: "JUNO" com fundo preto e bordas arredondadas.
 
@@ -19,7 +19,7 @@ Imagem: Centralizada com largura de 200.
 
 Descrição: Texto sobre o Juno em um container com fundo semitransparente.
 
-VELA
+#### VELA
 
 Título: "VELA" com fundo preto e bordas arredondadas.
 
@@ -27,7 +27,7 @@ Imagem: Centralizada com largura de 200.
 
 Descrição: Texto sobre Vela em um container com fundo semitransparente.
 
-LUPUS
+#### LUPUS
 
 Título: "LUPUS" com fundo preto e bordas arredondadas.
 
