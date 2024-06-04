@@ -1,5 +1,7 @@
 # Explicação da tela
 
+![imgnick1](https://github.com/MariSantiago0/JetForceGeminiApp/assets/128262640/6f66753c-c917-4d76-8f21-822dd3c27eb9)
+
 Essa tela exibe uma imagem de fundo, uma imagem com o título e quatro botões navegáveis. A estrutura principal do código possui um "MainApp" que Define o tema e a tela inicial (TelaMenu), e a "TelaMenu" que usa um Stack para sobrepor a imagem de fundo com o conteúdo do menu.
 
 ## Componentes da Tela
@@ -60,5 +62,3 @@ class TelaMenu extends StatelessWidget {
 ```
 
 No código acima podemos obervar a estrutura com a imagem de fundo, titulo na parte superior da tela, e o código responsável por um dos botões (os outros são o mesmo mas com "Text" diferente").
-
-![imgnick1](https://github.com/MariSantiago0/JetForceGeminiApp/assets/128262640/6f66753c-c917-4d76-8f21-822dd3c27eb9)
